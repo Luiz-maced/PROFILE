@@ -1,5 +1,6 @@
+
 <div align="center">
-  <img height="350em" src="./.github/assets/banner.png"/>
+  <img width="1862" height="13" alt="lineBar" src="https://github.com/user-attachments/assets/5c96cdc9-d532-44b7-be7f-603182aa0af0" />
 </div>
 
 <h3 align="center">
@@ -7,7 +8,7 @@
 </h3>
 
 
-<img src="./.github/assets/lineBar.png" width="100%" height="8px"/>
+ <img width="1862" height="13" alt="lineBar" src="https://github.com/user-attachments/assets/5c96cdc9-d532-44b7-be7f-603182aa0af0" />
 
 <div><br />
 
@@ -20,7 +21,7 @@
 
 ## &nbsp;My Stack
 
-<img src="https://skillicons.dev/icons?i=vscode,html,css,js,cs,angular,ts,nodejs,react,nextjs,tailwind,aws,git,github,postgres&theme=dark" />
+<img src="https://skillicons.dev/icons?i=vscode,html,css,java,cs,angular,aws,git,github,postgres,idea,linux,postman,flask,hibernate&theme=dark" />
 
 #
 
@@ -41,7 +42,7 @@
 <a href="https://www.linkedin.com/in/luizmaced/"><img src="https://img.shields.io/badge/-LinkedIn-020114?style=for-the-badge&amp;logo=linkedin&amp;logoColor=6ED2B6&amp;color:FFF" alt="LinkedIn"></a>
 </div>
 
-<img src="./.github/assets/lineBar.png" width="100%" height="8px"/>
+<img width="1862" height="13" alt="lineBar" src="https://github.com/user-attachments/assets/5c96cdc9-d532-44b7-be7f-603182aa0af0" />
 
 
 ## 📌 &nbsp;Pinned Repositories
